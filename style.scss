@@ -1,0 +1,26 @@
+@import './variable';
+body{
+    background-color:$bgcolor;
+
+}
+
+.Pink{
+    background-image:$bg-gradient;
+    background-repeat:no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    font-family:$fonts;
+}
+
+table{
+    width: 100%;
+    background-color: $bgcolor;
+    td{
+        width: 50%;
+    }
+    hr{
+        height: 6px;
+        background-color:#222222;
+        border-width: 0;
+    }
+}
